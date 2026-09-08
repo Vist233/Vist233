@@ -14,16 +14,20 @@
   <a href="mailto:zhangyvjing@outlook.com">Contact</a>
 </p>
 
-## AI Product Engineering
+## AI Product Engineering 
 
-I focus on AI Product Engineering: product judgment, technical systems, and useful agents in the AI era.
+I build reliable execution systems for AI agents:
+runtimes, tool semantics, async workers, context management and LLM gateways.
 
 Public work:
-
-- [AI-Web-Searcher](https://github.com/Vist233/AI-Web-Searcher) — search infrastructure for agent workflows.
-- [Sakuragent](https://github.com/Vist233/Sakuragent) — agent runtime experiments around tools, memory, and structured output.
 - [infinity_Agents](https://github.com/Vist233/infinity_Agents) — applied AI workflow experiments for research work.
 
-Writing and design notes live at [zhangyvjing.com/blog](https://zhangyvjing.com/blog/).
+Current Focus
+Long-horizon execution
+Agent runtime reliability
+LLM gateway / routing
+Tool & context semantics
 
-Social: [Zhihu](https://www.zhihu.com/people/vist-18) · [X](https://x.com/zhangyvjing233)
+Writing and design notes live at [zhangyvjing.com](https://zhangyvjing.com/blog/).
+
+Social: [X](https://x.com/zhangyvjing233)
