@@ -1,19 +1,19 @@
-<p align="center">
-  <a href="https://zhangyvjing.com/">
-    <img src="./assets/profile-system.svg" alt="ZhangYvJing" width="100%">
-  </a>
-</p>
+<div align="center">
 
-  I build reliable agent systems and AI products that turn complex work into clear, inspectable workflows.
+# Vist
 
-- [Infinity Agents](https://github.com/Vist233/infinity_Agents) — a research workspace that turns scientific questions into reproducible methods, asynchronous runs, and downloadable results.
-- [AI-Web-Searcher](https://github.com/Vist233/AI-Web-Searcher) — an MCP search server combining web search, AI reranking, and structured content extraction.
-- [Sakuragent](https://github.com/Vist233/Sakuragent) — a lightweight Python framework for building observable, tool-using agents across multiple model providers.
+[zhangyvjing.com](https://zhangyvjing.com/)
 
-<p align="center">
-  <a href="https://x.com/zhangyvjing233">X</a>
-  &nbsp;·&nbsp;
-  <a href="https://zhangyvjing.com/blog/">Blog</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:zhangyvjing@outlook.com">Contact</a>
-</p>
+**Now**
+
+[Sakura](https://github.com/Vist233/Sakura) — Composable, embeddable coding agent runtime.
+
+[Infinity Agents](https://github.com/Vist233/infinity_Agents) — Long-horizon scientific task execution and artifact chains.
+
+**Previous**
+
+[ShopValidator](https://github.com/Vist233/ShopValidator) — Factual verification tool for dining decisions.
+
+[Blog](https://zhangyvjing.com/blog/) · [RSS](https://zhangyvjing.com/blog/rss.xml) · [X](https://x.com/zhangyvjing233) · [Email](mailto:zhangyvjing@outlook.com)
+
+</div>
